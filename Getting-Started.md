@@ -1,4 +1,3 @@
-# Getting Started
 Welcome to the **AI-Powered Collaborative Research Assistant**! This guide will help you quickly set up the project locally and start exploring its features.
 
 ### Prerequisites
